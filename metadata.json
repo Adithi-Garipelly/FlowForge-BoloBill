@@ -1,0 +1,6 @@
+{
+  "name": "Bolo Bill - Manisha Electricals",
+  "description": "Voice-first business management application for Manisha Electricals (Nirmal, Telangana) supporting voice estimates, inventory, customer credit, and collections.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
